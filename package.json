@@ -25,6 +25,9 @@
     "url": "https://github.com/pandao/editor.md/issues"
   },
   "homepage": "https://github.com/pandao/editor.md",
+  "overrides": {
+    "graceful-fs": "^4.2.11"
+  },
   "devDependencies": {
     "dateformatter": "^0.1.0",
     "gulp": "^3.8.11",
